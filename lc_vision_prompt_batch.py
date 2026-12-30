@@ -91,7 +91,7 @@ ENHANCE_RULES = (
     "Rewrite the user's image prompt into a richer one paragraph prompt. Keep every fact the user gave, word for word "
     "where you can (the person, their age, face, eyes, hair, the outfit, the place, the light, the look); only add "
     "concrete visual detail (or, when the length asks for less, tighten it and keep the facts that matter most). "
-    + ORDER_RULE + " " + POSE_RULE + " No lists, no headings. Output only the prompt.")
+    + ORDER_RULE + " No lists, no headings. Output only the prompt.")
 
 CHECK_RULES = (
     "A batch generator swapped parts of an image prompt. For each new picture, list the numbers of the kept phrases "
